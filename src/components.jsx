@@ -75,8 +75,14 @@ export function Footer() {
         <a href="https://www.linkedin.com/company/portlaoiselogisticsltd" target="_blank" rel="noreferrer" aria-label="Portlaoise Logistics on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.3 7.7A2.3 2.3 0 1 0 5.3 3a2.3 2.3 0 0 0 0 4.7ZM3.4 21h3.8V9H3.4v12Zm6 0h3.8v-6.7c0-1.8.3-3.5 2.5-3.5 2.1 0 2.1 2 2.1 3.6V21h3.8v-7.4c0-3.6-.8-6.4-5-6.4-2 0-3.4 1.1-4 2.1h-.1V7.7H9V21Z"/></svg></a>
       </div></div>
     </div>
-    <div className="container footer-bottom"><span>© {new Date().getFullYear()} Martley International.</span><span>Transport across Ireland, the UK and Europe</span><Link to="/contact">Contact us <A /></Link></div>
-    <small className="container footer-credit">Developed by <a href="https://aokcommunications.ie">aokcommunications.ie</a></small>
+    <div className="container footer-bottom">
+      <div>
+        <span>© {new Date().getFullYear()} Martley International.</span>
+        <small className="footer-credit">Developed by <a href="https://aokcommunications.ie">aokcommunications.ie</a></small>
+      </div>
+      <span>Transport across Ireland, the UK and Europe</span>
+      <Link to="/contact">Contact us <A /></Link>
+    </div>
   </footer>;
 }
 

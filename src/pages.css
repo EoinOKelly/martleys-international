@@ -38,7 +38,7 @@ h1,h2,h3,.brand-main{font-family:'Barlow Condensed','Arial Narrow',Impact,sans-s
 .cold-content,.page-cta-inner>div{min-width:0}
 .page-heading h2{font-size:clamp(2.75rem,4.6vw,4.7rem);line-height:1.02;letter-spacing:0;text-transform:none}
 .page-cta h2{font-size:clamp(3rem,5.4vw,5.5rem);line-height:.96}
-.footer-bottom a{color:#fff;font-weight:700;text-transform:uppercase;letter-spacing:.1em}
+.footer-bottom>a{color:#fff;font-weight:700;text-transform:uppercase;letter-spacing:.1em}
 .footer-bottom a:hover{color:#1596d2}
 @media(max-width:900px){.hero h1{font-size:clamp(4rem,11vw,7rem)}.page-hero h1{font-size:clamp(4rem,10vw,7rem)}}
 @media(max-width:650px){
