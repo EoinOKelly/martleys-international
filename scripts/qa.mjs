@@ -55,8 +55,9 @@ try {
       await page.locator('input[name="email"]').fill('test@example.com');
       assert.equal(await page.locator('select[name="service"]').evaluate(element => element.required), false, 'Service is optional');
       await page.locator('textarea[name="details"]').fill('Test load details');
-      await page.getByRole('button', { name: /Create email enquiry/i }).click();
-      assert.match(await page.getByRole('status').textContent(), /Opening your email application/);
+      await page.route('**/api/contact', route => route.fulfill({ json: { message: 'Email sent successfully!' } }));
+      await page.getByRole('button', { name: 'Send enquiry' }).click();
+      await page.getByRole('status').filter({ hasText: 'Your enquiry has been sent' }).waitFor();
     }
     await context.close();
   }

@@ -3,5 +3,6 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
+  server: { proxy: { '/api/contact': { target: 'https://aok-website.onrender.com', changeOrigin: true } } },
   build: { outDir: 'dist', assetsDir: 'assets', target: 'es2020' }
 });

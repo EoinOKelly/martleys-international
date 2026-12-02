@@ -36,4 +36,4 @@ This checks every route from 320 through 1440 CSS pixels in local Edge Chromium,
 - Freight and team photography was supplied within that draft document.
 - The hero uses a 39-second excerpt of the supplied V2 footage, including the new truck close-ups and wash sequence. Desktop gets a silent 1080p H.264 encode (`hero-drone-hq.mp4`, about 22 MB); narrower screens get a silent 720p, 30 fps encode (`hero-drone.mp4`, about 12 MB). Only the matching source is requested. A WebP poster from the opening shot appears first. Playback waits until the hero enters view and is skipped for reduced motion or data saving.
 - Fonts are bundled locally through Fontsource.
-- The contact form composes a `mailto:` message in the visitor's email app; it does not submit to a backend.
+- The contact form posts to `/api/contact`. Vite and Vercel forward it to the shared AOK Emails service on Render. Deploy the `martleys` site configuration in AOK Emails before releasing the form so enquiries go to `info@martleytransport.com`. SMTP credentials are managed in Render.
