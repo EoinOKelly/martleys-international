@@ -76,6 +76,7 @@ export function Footer() {
       </div></div>
     </div>
     <div className="container footer-bottom"><span>© {new Date().getFullYear()} Martley International.</span><span>Transport across Ireland, the UK and Europe</span><Link to="/contact">Contact us <A /></Link></div>
+    <small className="container footer-credit">Developed by <a href="https://aokcommunications.ie">aokcommunications.ie</a></small>
   </footer>;
 }
 

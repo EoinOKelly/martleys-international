@@ -168,6 +168,8 @@
 .footer-social-icons a{width:42px;height:42px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.25);transition:background .2s,border-color .2s,color .2s}
 .footer-social-icons a:hover{background:#1596d2;border-color:#1596d2;color:#fff}
 .footer-social-icons svg{width:21px;height:21px;fill:currentColor}
+.footer-credit{display:block;padding-bottom:12px;color:#9aafc0;font-size:10px;text-align:center}
+.footer-credit a:hover,.footer-credit a:focus-visible{text-decoration:underline}
 .adare-home .page-cta h2{font-family:'Barlow Condensed','Arial Narrow',Impact,sans-serif;font-weight:700;letter-spacing:0}
 .adare-home .page-cta .button{background:#1596d2;color:#fff}
 .adare-home .page-cta .button:hover{background:#087fb8}
