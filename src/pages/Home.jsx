@@ -2,7 +2,7 @@ import { Link } from 'react-router';
 import { ContactCta, useHeroVideo, usePage } from '../components.jsx';
 
 export default function Home() {
-  usePage('Martley International', 'Temperature-controlled freight, bulk haulage, low loader and heavy haulage across Ireland, the UK and Europe.');
+  usePage('Transport & Logistics', 'Temperature-controlled freight, bulk haulage, low loader and heavy haulage across Ireland, the UK and Europe.');
   const videoRef = useHeroVideo();
   return <main id="main" className="adare-home">
     <section className="hero" aria-label="Martley trucks on the road and at the depot">
@@ -13,7 +13,7 @@ export default function Home() {
 
     <section className="home-welcome" id="welcome"><div className="container">
       <h1>Transport &amp; Logistics across Ireland, the UK &amp; Europe.</h1>
-      <p>Martley International is an Irish-owned transport and logistics company with over 40 years of experience serving Ireland, the UK, and Europe. We specialise in temperature-controlled freight, ambient goods, bulk haulage, low loader and heavy haulage. Based in Portlaoise with direct M7 access, we are ideally located for rapid nationwide and international transport.</p>
+      <p>Martley International Transport is an Irish-owned transport and logistics company with over 40 years of experience serving Ireland, the UK, and Europe. We specialise in temperature-controlled freight, ambient goods, bulk haulage, low loader and heavy haulage. Based in Portlaoise with direct M7 access, we are ideally located for rapid nationwide and international transport.</p>
       <Link className="welcome-link" to="/about">About the company <span aria-hidden="true">↗</span></Link>
     </div></section>
 

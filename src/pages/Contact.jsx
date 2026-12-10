@@ -5,7 +5,7 @@ import { A, Kicker, PageHero, usePage } from '../components.jsx';
 const serviceOptions = ['Temperature-Controlled Freight', 'Bulk Haulage', 'Low Loader & Heavy Haulage', 'Secure Warehousing & Storage', 'Other enquiry'];
 
 export default function Contact() {
-  usePage('Contact Us', 'Contact Martley International in Portlaoise for temperature-controlled freight, bulk haulage, low loader and heavy haulage, secure warehousing and international transport enquiries.');
+  usePage('Contact Us', 'Contact Martley International Transport in Portlaoise for temperature-controlled freight, bulk haulage, low loader and heavy haulage, secure warehousing and international transport enquiries.');
   const [params] = useSearchParams();
   const suggestedService = params.get('service');
   const initialService = useMemo(() => serviceOptions.includes(suggestedService) ? suggestedService : '', [suggestedService]);

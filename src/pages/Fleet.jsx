@@ -8,7 +8,7 @@ const fleet = [
 ];
 
 export default function Fleet() {
-  usePage('Our Fleet', 'Explore Martley International’s Scania trucks, Chereau refrigerated trailers, tipper fleet and specialist recovery equipment.');
+  usePage('Our Fleet', 'Explore Martley International Transport’s Scania trucks, Chereau refrigerated trailers, tipper fleet and specialist recovery equipment.');
   return <main id="main"><PageHero eyebrow="OUR FLEET" lead="Scania trucks, refrigerated and tipper trailers, and specialist recovery equipment." image="fleet-hero.jpg" position="center 52%">OUR<br/><em>FLEET.</em></PageHero>
     <section className="page-section"><div className="container story-grid"><div><SectionTitle number="01 / VEHICLES & EQUIPMENT">Vehicles &amp; Equipment</SectionTitle></div><div className="prose"><p>Our fleet combines tractor units, rigid tippers, refrigerated trailers, tipper trailers, and specialist recovery vehicles. All vehicles are maintained at our in-house workshop under a strict Preventative Maintenance Schedule and Vehicle Replacement Policy. Operations are supported by 24-hour breakdown cover, in-house vehicle wash facilities, live monitoring and GPS tracking systems.</p></div></div></section>
     <section className="page-section tint"><div className="container fleet-catalog">{fleet.map(item => <article key={item.tag}>{item.image ? <img src={`/assets/${item.image}`} alt={item.alt} width="1200" height="800" loading="lazy"/> : <div className="catalog-placeholder"><span>04</span><strong>RECOVERY<br/>READY.</strong></div>}<div><span>{item.tag}</span><h3>{item.title}</h3>{item.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}</div></article>)}</div></section>

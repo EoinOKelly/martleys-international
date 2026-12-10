@@ -1,7 +1,7 @@
 import { ContactCta, PageHero, SectionTitle, usePage } from '../components.jsx';
 
 export default function Services() {
-  usePage('Our Services', 'Explore temperature-controlled and dry freight, bulk haulage, low loader and heavy haulage, and secure warehousing with Martley International.');
+  usePage('Our Services', 'Explore temperature-controlled and dry freight, bulk haulage, low loader and heavy haulage, and secure warehousing with Martley International Transport.');
   return <main id="main">
     <PageHero eyebrow="OUR SERVICES" lead="Temperature-controlled and dry freight, bulk haulage, low loader and heavy haulage, and secure warehousing." image="services-hero.jpg">OUR<br/><em>SERVICES.</em></PageHero>
     <nav className="page-jump" aria-label="Services on this page"><div className="container"><a href="#temperature-controlled">Temperature-controlled &amp; dry freight</a><a href="#bulk-haulage">Bulk Haulage</a><a href="#low-loader-heavy-haulage">Low Loader &amp; Heavy Haulage</a><a href="#secure-warehousing">Secure Warehousing &amp; Storage</a></div></nav>

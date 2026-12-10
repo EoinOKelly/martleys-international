@@ -4,7 +4,7 @@ import { Link, NavLink, useLocation } from 'react-router';
 export const A = ({ children }) => <span aria-hidden="true">{children || '↗'}</span>;
 
 export function Brand() {
-  return <Link className="brand" to="/" aria-label="Martley International, back to home"><img className="brand-logo" src="/assets/martley-logo.svg" alt="Martley International" width="4907" height="964"/></Link>;
+  return <Link className="brand" to="/" aria-label="Martley International Transport, back to home"><img className="brand-logo" src="/assets/martley-logo.svg" alt="Martley International Transport" width="4907" height="964"/></Link>;
 }
 
 const navItems = [
@@ -71,13 +71,13 @@ export function Footer() {
       <div className="footer-contact"><span className="footer-label">CONTACT</span><a href="tel:+353578620888">+353 (0)57 862 0888</a><a href="mailto:info@martleytransport.com">info@martleytransport.com</a></div>
       <div className="footer-social"><span className="footer-label">FOLLOW</span><div className="footer-social-icons">
         <a href="https://www.facebook.com/portlaoiselogistics/" target="_blank" rel="noreferrer" aria-label="Martley International Transport on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-9h3l.5-3.5h-3.5V7.3c0-1 .3-1.8 1.8-1.8H17V2.4c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.6v2.6H7V13h3v9h3.5Z"/></svg></a>
-        <a href="https://www.instagram.com/martley_international?mdxt=MWswa3JpdXQyamRnYQ%3D%3D" target="_blank" rel="noreferrer" aria-label="Martley International on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fillRule="evenodd" d="M7.2 2h9.6A5.2 5.2 0 0 1 22 7.2v9.6a5.2 5.2 0 0 1-5.2 5.2H7.2A5.2 5.2 0 0 1 2 16.8V7.2A5.2 5.2 0 0 1 7.2 2Zm-.2 2A3 3 0 0 0 4 7v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm10.8 1.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" clipRule="evenodd"/></svg></a>
+        <a href="https://www.instagram.com/martley_international?mdxt=MWswa3JpdXQyamRnYQ%3D%3D" target="_blank" rel="noreferrer" aria-label="Martley International Transport on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fillRule="evenodd" d="M7.2 2h9.6A5.2 5.2 0 0 1 22 7.2v9.6a5.2 5.2 0 0 1-5.2 5.2H7.2A5.2 5.2 0 0 1 2 16.8V7.2A5.2 5.2 0 0 1 7.2 2Zm-.2 2A3 3 0 0 0 4 7v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm10.8 1.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" clipRule="evenodd"/></svg></a>
         <a href="https://www.linkedin.com/company/portlaoiselogisticsltd" target="_blank" rel="noreferrer" aria-label="Portlaoise Logistics on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.3 7.7A2.3 2.3 0 1 0 5.3 3a2.3 2.3 0 0 0 0 4.7ZM3.4 21h3.8V9H3.4v12Zm6 0h3.8v-6.7c0-1.8.3-3.5 2.5-3.5 2.1 0 2.1 2 2.1 3.6V21h3.8v-7.4c0-3.6-.8-6.4-5-6.4-2 0-3.4 1.1-4 2.1h-.1V7.7H9V21Z"/></svg></a>
       </div></div>
     </div>
     <div className="container footer-bottom">
       <div>
-        <span>© {new Date().getFullYear()} Martley International.</span>
+        <span>© {new Date().getFullYear()} Portlaoise Logistics Ltd trading as Martley International Transport.</span>
         <small className="footer-credit">Developed by <a href="https://aokcommunications.ie">aokcommunications.ie</a></small>
       </div>
       <span>Transport across Ireland, the UK and Europe</span>
@@ -114,7 +114,7 @@ export function ContactCta() {
 
 export function usePage(title, description) {
   useEffect(() => {
-    document.title = `${title} | Martley International`;
+    document.title = `${title} | Martley International Transport`;
     document.querySelector('meta[name="description"]')?.setAttribute('content', description);
   }, [title, description]);
 }
